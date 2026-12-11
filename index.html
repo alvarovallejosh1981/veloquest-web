@@ -56,7 +56,12 @@
   .plan { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
   .plan h3 { margin: 0 0 6px; font-size: 1.05rem; }
   .plan p { margin: 0; color: var(--text2); font-size: 0.97rem; }
-  .pronto { display: inline-block; margin-top: 8px; padding: 10px 18px; border-radius: 999px; background: var(--surface2); border: 1px solid var(--border); font-weight: 600; }
+  /* §3.1576–§3.1577: la app está en Google Play desde el 10-dic; el botón lleva a /descargar/, que resuelve por el teléfono. */
+  .descarga { margin: 16px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+  .descarga span { color: var(--text2); font-size: 0.97rem; }
+  .boton { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: #0f0f13; font-weight: 700; text-decoration: none; }
+  @media (prefers-color-scheme: light) { .boton { color: #ffffff; } }
+  .boton:hover { filter: brightness(1.08); }
   footer { padding: 32px 0 64px; border-top: 1px solid var(--border); color: var(--text2); font-size: 0.93rem; }
   footer p { margin: 0 0 10px; }
   nav.legal { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 14px 0; }
@@ -91,10 +96,10 @@
       </div>
       <div class="plan">
         <h3>Atleta</h3>
-        <p>Suscripción mensual o anual para el contenido exclusivo: rankings oficiales, rutas y colecciones Atleta, y duelos y desafíos de equipo.</p>
+        <p>Suscripción mensual para el contenido exclusivo: rankings oficiales, rutas y colecciones Atleta, y duelos y desafíos de equipo.</p>
       </div>
     </div>
-    <p class="pronto">Próximamente en Google Play</p>
+    <p class="descarga"><a class="boton" href="/descargar/">Descarga VeloQuest</a> <span>En Android, desde Google Play. En iPhone, muy pronto.</span></p>
   </section>
 
   <section aria-labelledby="contacto">
