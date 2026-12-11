@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VeloQuest — El desafío está ahí afuera</title>
 <meta name="description" content="VeloQuest es una plataforma deportiva para ciclistas y runners de Santiago de Chile: graba tus salidas con GPS, gana XP y medallas, completa desafíos y compite en rutas icónicas.">
-<meta name="theme-color" content="#0f0f13">
+<meta name="theme-color" content="#0f0f13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
 <style>
   :root {
     --bg: #0f0f13;
@@ -62,6 +63,7 @@
   .boton { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: #0f0f13; font-weight: 700; text-decoration: none; }
   @media (prefers-color-scheme: light) { .boton { color: #ffffff; } }
   .boton:hover { filter: brightness(1.08); }
+  .boton:focus-visible { border-radius: 999px; } /* `a:focus-visible` (0,1,1) le ponía 4 px y la píldora pasaba a rectángulo */
   footer { padding: 32px 0 64px; border-top: 1px solid var(--border); color: var(--text2); font-size: 0.93rem; }
   footer p { margin: 0 0 10px; }
   nav.legal { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 14px 0; }
