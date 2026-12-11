@@ -66,6 +66,7 @@
   section p { margin: 0 0 16px; color: var(--text2); max-width: 60ch; }
   .boton { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--boton); color: var(--boton-texto); font-weight: 700; text-decoration: none; min-height: 48px; }
   .boton:hover { filter: brightness(1.08); }
+  .boton:focus-visible { border-radius: 999px; } /* `a:focus-visible` (0,1,1) le ponía 4 px: ronda de veloquest-web #1 */
   .pronto { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--surface2); border: 1px solid var(--border); font-weight: 600; }
   .aviso { color: var(--text2); font-size: 0.97rem; }
   footer { padding: 32px 0 64px; border-top: 1px solid var(--border); color: var(--text2); font-size: 0.93rem; }
